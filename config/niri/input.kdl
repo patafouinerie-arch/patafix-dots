@@ -1,0 +1,18 @@
+input {
+    keyboard {
+        xkb {
+            layout "us,fr"
+    	}
+	track-layout "global"
+    }
+
+    touchpad {
+        tap
+        disabled-on-external-mouse
+    }
+
+    trackpoint {
+    }
+
+    warp-mouse-to-focus
+}
